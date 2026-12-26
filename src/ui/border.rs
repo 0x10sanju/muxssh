@@ -15,13 +15,13 @@ pub fn draw(frame: &mut Frame, state: &State) -> Rect {
     let block = Block::bordered()
         .title(Line::from(vec![
             Span::styled(
-                " SSH",
+                " Mux",
                 Style::default()
                     .fg(colors.ssh_text)
                     .add_modifier(Modifier::BOLD),
             ),
             Span::styled(
-                " ROVER ",
+                "SSH ",
                 Style::default()
                     .fg(colors.rover_text)
                     .add_modifier(Modifier::BOLD),
