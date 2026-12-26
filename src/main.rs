@@ -173,7 +173,7 @@ fn main() -> std::io::Result<()> {
                                     .unwrap_or(raw.as_str());
 
                                 println!();
-                                println!("SSH Rover");
+                                println!("MuxSSH");
                                 println!("Connecting to {}@{}...", state.username, ip);
                                 println!("Enter the password of {}", state.username);
                                 std::process::Command::new("ssh")
@@ -181,7 +181,7 @@ fn main() -> std::io::Result<()> {
                                     .status()
                                     .unwrap();
 
-                                println!("Bye from SSH Rover!");
+                                println!("Bye from MuxSSH!");
 
                                 return Ok(());
                             }
@@ -256,7 +256,7 @@ fn main() -> std::io::Result<()> {
                                     .map(|(_, rest)| rest.trim_end_matches(')'))
                                     .unwrap_or(raw.as_str());
                                 println!();
-                                println!("SSH Rover");
+                                println!("MuxSSH");
                                 println!("Connecting to {}@{}...", state.username, ip);
                                 println!("Enter the password of {}", state.username);
                                 std::process::Command::new("ssh")
@@ -264,7 +264,7 @@ fn main() -> std::io::Result<()> {
                                     .status()
                                     .unwrap();
 
-                                println!("Bye from SSH Rover!");
+                                println!("Bye from MuxSSH!");
 
                                 return Ok(());
                             }
@@ -330,7 +330,7 @@ fn main() -> std::io::Result<()> {
                                 ratatui::restore();
 
                                 println!();
-                                println!("SSH Rover");
+                                println!("MuxSSH");
                                 println!(
                                     "Connecting to {}@{}...",
                                     state.manual_username, state.manual_ip
@@ -341,7 +341,7 @@ fn main() -> std::io::Result<()> {
                                     .status()
                                     .unwrap();
 
-                                println!("Bye from SSH Rover!");
+                                println!("Bye from MuxSSH!");
 
                                 return Ok(());
                             } else {
@@ -529,6 +529,6 @@ fn main() -> std::io::Result<()> {
     }
 
     ratatui::restore();
-    println!("Bye from SSH Rover!");
+    println!("Bye from MuxSSH!");
     Ok(())
 }
