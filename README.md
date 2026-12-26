@@ -1,4 +1,4 @@
-# SSH Rover
+# MuxSSH
 
 A terminal application for discovering hosts on a local network and connecting to them over SSH.
 
@@ -15,7 +15,6 @@ A terminal application for discovering hosts on a local network and connecting t
 - Discover hosts on your local network
 - Scan custom IPv4 CIDR ranges
 - Connect to a single host over SSH
-- Shows the correct install command for Nmap and OpenSSH based on your Linux distro
 - multiple color themes
 
 ## Requirements
@@ -26,16 +25,15 @@ A terminal application for discovering hosts on a local network and connecting t
 ## Installation
 
 ```bash
-cargo install ssh-rover
+cargo install muxssh
 ```
 
 ## Usage
 
 ```bash
-ssh-rover
+muxssh
 ```
 
 ## License
 
 GPL-3
-
