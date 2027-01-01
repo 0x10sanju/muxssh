@@ -1,6 +1,6 @@
 [package]
 name = "muxssh"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
 description = "A terminal user interface (TUI) for discovering hosts on a local network and connecting to them over SSH."
 license = "GPL-3.0"
